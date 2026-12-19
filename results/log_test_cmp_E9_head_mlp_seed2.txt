@@ -1,0 +1,21 @@
+[O] deep_bow_fr_s1.npz           true=deep_bow  pred=deep_bow  conf=0.55  windows correct 19/34
+[X] deep_bow_fr_s2.npz           true=deep_bow  pred=light_bow conf=0.60  windows correct 11/31
+[O] light_bow_fr_s1.npz          true=light_bow pred=light_bow conf=0.93  windows correct 35/37
+[O] light_bow_fr_s2.npz          true=light_bow pred=light_bow conf=0.95  windows correct 32/32
+[O] nod_fr_s1.npz                true=nod       pred=nod       conf=0.56  windows correct 19/29
+[X] nod_fr_s2.npz                true=nod       pred=light_bow conf=0.82  windows correct 4/31
+[X] shake_fr_s1.npz              true=shake     pred=nod       conf=0.70  windows correct 2/30
+[O] shake_fr_s2.npz              true=shake     pred=shake     conf=0.82  windows correct 31/32
+[O] wave_fr_s1.npz               true=wave      pred=wave      conf=0.85  windows correct 31/33
+[O] wave_fr_s2.npz               true=wave      pred=wave      conf=0.90  windows correct 29/30
+
+Test window accuracy: 0.668  (213/319)
+Test video accuracy:  0.700  (7/10)
+
+Window confusion matrix (rows = true, cols = pred):
+['deep_bow', 'light_bow', 'nod', 'shake', 'wave']
+[[30 35  0  0  0]
+ [ 0 67  0  2  0]
+ [ 3 34 23  0  0]
+ [ 0  0 29 33  0]
+ [ 3  0  0  0 60]]

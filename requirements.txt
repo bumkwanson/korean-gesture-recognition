@@ -1,0 +1,22 @@
+# Python 3.10 (environment.yml 과 같은 버전)
+numpy
+scipy
+pandas
+pillow
+matplotlib
+pyyaml
+networkx
+mediapipe==0.10.21
+tensorflow==2.15.0
+opencv-python==4.11.0.86
+pytubefix==10.2.1
+tqdm==4.67.1
+protobuf==4.25.3
+imageio
+imageio-ffmpeg
+rich
+websockets
+yourdfpy
+viser
+# PyTorch: GPU가 있으면 https://pytorch.org 에서 CUDA 버전에 맞는 명령으로 설치
+torch

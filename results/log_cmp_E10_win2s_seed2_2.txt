@@ -1,0 +1,67 @@
+{
+  "run_name": "cmp_E10_win2s_seed2",
+  "normalize_facing": true,
+  "augment_mirror": true,
+  "use_velocity": false,
+  "postprocess": true,
+  "add_friend_to_train": false,
+  "model_type": "mlp",
+  "use_head_rel": true,
+  "smooth_window": 5,
+  "seq_length": 60,
+  "stride": 15,
+  "seed": 42,
+  "X_train": [
+    1320,
+    60,
+    132
+  ],
+  "X_val": [
+    145,
+    60,
+    132
+  ]
+}
+
+Device: cuda
+Input shape: (60, 132) -> input_size 7920
+Model: mlp, parameters: 1022469
+Epoch 01/30 | Train Loss: 0.8704 | Train Acc: 0.658 | Val Loss: 0.7052 | Val Acc: 0.669
+Epoch 02/30 | Train Loss: 0.5322 | Train Acc: 0.783 | Val Loss: 0.6978 | Val Acc: 0.710
+Epoch 03/30 | Train Loss: 0.3963 | Train Acc: 0.851 | Val Loss: 0.8094 | Val Acc: 0.503
+Epoch 04/30 | Train Loss: 0.3019 | Train Acc: 0.893 | Val Loss: 0.9351 | Val Acc: 0.559
+Epoch 05/30 | Train Loss: 0.2121 | Train Acc: 0.936 | Val Loss: 1.3504 | Val Acc: 0.455
+Epoch 06/30 | Train Loss: 0.1748 | Train Acc: 0.948 | Val Loss: 1.4004 | Val Acc: 0.648
+Epoch 07/30 | Train Loss: 0.1536 | Train Acc: 0.953 | Val Loss: 1.4931 | Val Acc: 0.710
+Epoch 08/30 | Train Loss: 0.1215 | Train Acc: 0.964 | Val Loss: 1.5136 | Val Acc: 0.600
+Epoch 09/30 | Train Loss: 0.1104 | Train Acc: 0.967 | Val Loss: 2.1565 | Val Acc: 0.738
+Epoch 10/30 | Train Loss: 0.1147 | Train Acc: 0.957 | Val Loss: 1.8065 | Val Acc: 0.759
+Epoch 11/30 | Train Loss: 0.0906 | Train Acc: 0.972 | Val Loss: 2.0866 | Val Acc: 0.759
+Epoch 12/30 | Train Loss: 0.1087 | Train Acc: 0.959 | Val Loss: 1.7581 | Val Acc: 0.745
+Epoch 13/30 | Train Loss: 0.1149 | Train Acc: 0.962 | Val Loss: 2.3326 | Val Acc: 0.717
+Epoch 14/30 | Train Loss: 0.0707 | Train Acc: 0.975 | Val Loss: 2.3091 | Val Acc: 0.559
+Epoch 15/30 | Train Loss: 0.0549 | Train Acc: 0.980 | Val Loss: 3.1524 | Val Acc: 0.655
+Epoch 16/30 | Train Loss: 0.0658 | Train Acc: 0.972 | Val Loss: 2.4341 | Val Acc: 0.634
+Epoch 17/30 | Train Loss: 0.1028 | Train Acc: 0.962 | Val Loss: 2.2483 | Val Acc: 0.710
+Epoch 18/30 | Train Loss: 0.0612 | Train Acc: 0.978 | Val Loss: 2.4916 | Val Acc: 0.772
+Epoch 19/30 | Train Loss: 0.0634 | Train Acc: 0.977 | Val Loss: 2.3783 | Val Acc: 0.766
+Epoch 20/30 | Train Loss: 0.0886 | Train Acc: 0.968 | Val Loss: 2.7591 | Val Acc: 0.697
+Epoch 21/30 | Train Loss: 0.0612 | Train Acc: 0.979 | Val Loss: 2.7716 | Val Acc: 0.552
+Epoch 22/30 | Train Loss: 0.0395 | Train Acc: 0.985 | Val Loss: 2.3721 | Val Acc: 0.703
+Epoch 23/30 | Train Loss: 0.0827 | Train Acc: 0.970 | Val Loss: 2.6993 | Val Acc: 0.593
+Epoch 24/30 | Train Loss: 0.0690 | Train Acc: 0.977 | Val Loss: 2.5054 | Val Acc: 0.545
+Epoch 25/30 | Train Loss: 0.0621 | Train Acc: 0.976 | Val Loss: 2.6290 | Val Acc: 0.669
+Epoch 26/30 | Train Loss: 0.0468 | Train Acc: 0.980 | Val Loss: 3.0056 | Val Acc: 0.579
+Epoch 27/30 | Train Loss: 0.0240 | Train Acc: 0.991 | Val Loss: 3.1594 | Val Acc: 0.745
+Epoch 28/30 | Train Loss: 0.0298 | Train Acc: 0.991 | Val Loss: 3.1453 | Val Acc: 0.655
+Epoch 29/30 | Train Loss: 0.0420 | Train Acc: 0.984 | Val Loss: 3.3665 | Val Acc: 0.752
+Epoch 30/30 | Train Loss: 0.0484 | Train Acc: 0.983 | Val Loss: 3.3120 | Val Acc: 0.676
+Best validation accuracy: 0.772
+
+Confusion matrix (rows = true, cols = pred):
+['deep_bow', 'light_bow', 'nod', 'shake', 'wave']
+[[32  0  0  0  0]
+ [ 2 24  0  0  0]
+ [ 0  0  0 31  0]
+ [ 0  0  0 29  0]
+ [ 0  0  0  0 27]]

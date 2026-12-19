@@ -1,0 +1,887 @@
+{
+ "deep_bow_fr2_front": {
+  "true": "deep_bow",
+  "seq_length": 30,
+  "stride": 15,
+  "windows": [
+   {
+    "start_frame": 0,
+    "pred": "nod",
+    "conf": 0.5143372416496277
+   },
+   {
+    "start_frame": 15,
+    "pred": "deep_bow",
+    "conf": 0.676696240901947
+   },
+   {
+    "start_frame": 30,
+    "pred": "deep_bow",
+    "conf": 0.9871184825897217
+   },
+   {
+    "start_frame": 45,
+    "pred": "deep_bow",
+    "conf": 0.9970483183860779
+   },
+   {
+    "start_frame": 60,
+    "pred": "deep_bow",
+    "conf": 0.9980592131614685
+   },
+   {
+    "start_frame": 75,
+    "pred": "deep_bow",
+    "conf": 0.9907718896865845
+   },
+   {
+    "start_frame": 90,
+    "pred": "deep_bow",
+    "conf": 0.8939435482025146
+   },
+   {
+    "start_frame": 105,
+    "pred": "nod",
+    "conf": 0.5057888031005859
+   },
+   {
+    "start_frame": 120,
+    "pred": "nod",
+    "conf": 0.5763580799102783
+   },
+   {
+    "start_frame": 135,
+    "pred": "deep_bow",
+    "conf": 0.371219277381897
+   },
+   {
+    "start_frame": 150,
+    "pred": "deep_bow",
+    "conf": 0.9731857180595398
+   },
+   {
+    "start_frame": 165,
+    "pred": "deep_bow",
+    "conf": 0.9905905723571777
+   },
+   {
+    "start_frame": 180,
+    "pred": "deep_bow",
+    "conf": 0.9882285594940186
+   },
+   {
+    "start_frame": 195,
+    "pred": "deep_bow",
+    "conf": 0.9587876796722412
+   },
+   {
+    "start_frame": 210,
+    "pred": "deep_bow",
+    "conf": 0.4311363697052002
+   },
+   {
+    "start_frame": 225,
+    "pred": "nod",
+    "conf": 0.5475608110427856
+   },
+   {
+    "start_frame": 240,
+    "pred": "nod",
+    "conf": 0.5141189098358154
+   },
+   {
+    "start_frame": 255,
+    "pred": "nod",
+    "conf": 0.3960876166820526
+   },
+   {
+    "start_frame": 270,
+    "pred": "deep_bow",
+    "conf": 0.9414787888526917
+   },
+   {
+    "start_frame": 285,
+    "pred": "deep_bow",
+    "conf": 0.9863942265510559
+   },
+   {
+    "start_frame": 300,
+    "pred": "deep_bow",
+    "conf": 0.988278329372406
+   },
+   {
+    "start_frame": 315,
+    "pred": "deep_bow",
+    "conf": 0.9671084880828857
+   },
+   {
+    "start_frame": 330,
+    "pred": "deep_bow",
+    "conf": 0.6358106136322021
+   },
+   {
+    "start_frame": 345,
+    "pred": "nod",
+    "conf": 0.5679186582565308
+   },
+   {
+    "start_frame": 360,
+    "pred": "nod",
+    "conf": 0.5011280179023743
+   },
+   {
+    "start_frame": 375,
+    "pred": "nod",
+    "conf": 0.45999062061309814
+   },
+   {
+    "start_frame": 390,
+    "pred": "deep_bow",
+    "conf": 0.9221311807632446
+   },
+   {
+    "start_frame": 405,
+    "pred": "deep_bow",
+    "conf": 0.9867139458656311
+   },
+   {
+    "start_frame": 420,
+    "pred": "deep_bow",
+    "conf": 0.9887527227401733
+   },
+   {
+    "start_frame": 435,
+    "pred": "deep_bow",
+    "conf": 0.9731096625328064
+   },
+   {
+    "start_frame": 450,
+    "pred": "deep_bow",
+    "conf": 0.8417627811431885
+   },
+   {
+    "start_frame": 465,
+    "pred": "nod",
+    "conf": 0.48010697960853577
+   },
+   {
+    "start_frame": 480,
+    "pred": "nod",
+    "conf": 0.6129902005195618
+   },
+   {
+    "start_frame": 495,
+    "pred": "deep_bow",
+    "conf": 0.6511150002479553
+   }
+  ]
+ },
+ "light_bow_fr2_front": {
+  "true": "light_bow",
+  "seq_length": 30,
+  "stride": 15,
+  "windows": [
+   {
+    "start_frame": 0,
+    "pred": "nod",
+    "conf": 0.5191794633865356
+   },
+   {
+    "start_frame": 15,
+    "pred": "light_bow",
+    "conf": 0.6476172208786011
+   },
+   {
+    "start_frame": 30,
+    "pred": "light_bow",
+    "conf": 0.7894943356513977
+   },
+   {
+    "start_frame": 45,
+    "pred": "light_bow",
+    "conf": 0.7937084436416626
+   },
+   {
+    "start_frame": 60,
+    "pred": "light_bow",
+    "conf": 0.7543302774429321
+   },
+   {
+    "start_frame": 75,
+    "pred": "light_bow",
+    "conf": 0.739387571811676
+   },
+   {
+    "start_frame": 90,
+    "pred": "light_bow",
+    "conf": 0.7615479826927185
+   },
+   {
+    "start_frame": 105,
+    "pred": "light_bow",
+    "conf": 0.5944073796272278
+   },
+   {
+    "start_frame": 120,
+    "pred": "nod",
+    "conf": 0.4839468002319336
+   },
+   {
+    "start_frame": 135,
+    "pred": "nod",
+    "conf": 0.47170355916023254
+   },
+   {
+    "start_frame": 150,
+    "pred": "light_bow",
+    "conf": 0.4256937503814697
+   },
+   {
+    "start_frame": 165,
+    "pred": "light_bow",
+    "conf": 0.8072845339775085
+   },
+   {
+    "start_frame": 180,
+    "pred": "light_bow",
+    "conf": 0.8365342020988464
+   },
+   {
+    "start_frame": 195,
+    "pred": "light_bow",
+    "conf": 0.839306652545929
+   },
+   {
+    "start_frame": 210,
+    "pred": "light_bow",
+    "conf": 0.8364361524581909
+   },
+   {
+    "start_frame": 225,
+    "pred": "light_bow",
+    "conf": 0.8393929600715637
+   },
+   {
+    "start_frame": 240,
+    "pred": "light_bow",
+    "conf": 0.8249465823173523
+   },
+   {
+    "start_frame": 255,
+    "pred": "light_bow",
+    "conf": 0.43747666478157043
+   },
+   {
+    "start_frame": 270,
+    "pred": "nod",
+    "conf": 0.48643314838409424
+   },
+   {
+    "start_frame": 285,
+    "pred": "nod",
+    "conf": 0.49955764412879944
+   },
+   {
+    "start_frame": 300,
+    "pred": "nod",
+    "conf": 0.4252645969390869
+   },
+   {
+    "start_frame": 315,
+    "pred": "light_bow",
+    "conf": 0.681698739528656
+   },
+   {
+    "start_frame": 330,
+    "pred": "light_bow",
+    "conf": 0.7595481276512146
+   },
+   {
+    "start_frame": 345,
+    "pred": "light_bow",
+    "conf": 0.758162260055542
+   },
+   {
+    "start_frame": 360,
+    "pred": "light_bow",
+    "conf": 0.7557536959648132
+   },
+   {
+    "start_frame": 375,
+    "pred": "light_bow",
+    "conf": 0.7496656179428101
+   },
+   {
+    "start_frame": 390,
+    "pred": "light_bow",
+    "conf": 0.48666808009147644
+   },
+   {
+    "start_frame": 405,
+    "pred": "nod",
+    "conf": 0.549874484539032
+   },
+   {
+    "start_frame": 420,
+    "pred": "nod",
+    "conf": 0.4819542169570923
+   },
+   {
+    "start_frame": 435,
+    "pred": "light_bow",
+    "conf": 0.7390182614326477
+   },
+   {
+    "start_frame": 450,
+    "pred": "light_bow",
+    "conf": 0.8377522230148315
+   },
+   {
+    "start_frame": 465,
+    "pred": "light_bow",
+    "conf": 0.8448671102523804
+   },
+   {
+    "start_frame": 480,
+    "pred": "light_bow",
+    "conf": 0.8130700588226318
+   }
+  ]
+ },
+ "nod_fr2_front": {
+  "true": "nod",
+  "seq_length": 30,
+  "stride": 15,
+  "windows": [
+   {
+    "start_frame": 0,
+    "pred": "nod",
+    "conf": 0.43103763461112976
+   },
+   {
+    "start_frame": 15,
+    "pred": "nod",
+    "conf": 0.3966769278049469
+   },
+   {
+    "start_frame": 30,
+    "pred": "nod",
+    "conf": 0.442162424325943
+   },
+   {
+    "start_frame": 45,
+    "pred": "nod",
+    "conf": 0.3966744542121887
+   },
+   {
+    "start_frame": 60,
+    "pred": "nod",
+    "conf": 0.3638409674167633
+   },
+   {
+    "start_frame": 75,
+    "pred": "nod",
+    "conf": 0.39075517654418945
+   },
+   {
+    "start_frame": 90,
+    "pred": "nod",
+    "conf": 0.4212513566017151
+   },
+   {
+    "start_frame": 105,
+    "pred": "nod",
+    "conf": 0.38203442096710205
+   },
+   {
+    "start_frame": 120,
+    "pred": "nod",
+    "conf": 0.38420167565345764
+   },
+   {
+    "start_frame": 135,
+    "pred": "nod",
+    "conf": 0.40650421380996704
+   },
+   {
+    "start_frame": 150,
+    "pred": "shake",
+    "conf": 0.45219686627388
+   },
+   {
+    "start_frame": 165,
+    "pred": "light_bow",
+    "conf": 0.36326509714126587
+   },
+   {
+    "start_frame": 180,
+    "pred": "nod",
+    "conf": 0.34201911091804504
+   },
+   {
+    "start_frame": 195,
+    "pred": "nod",
+    "conf": 0.39351093769073486
+   },
+   {
+    "start_frame": 210,
+    "pred": "nod",
+    "conf": 0.41895806789398193
+   },
+   {
+    "start_frame": 225,
+    "pred": "nod",
+    "conf": 0.3736867904663086
+   },
+   {
+    "start_frame": 240,
+    "pred": "nod",
+    "conf": 0.3641515374183655
+   },
+   {
+    "start_frame": 255,
+    "pred": "nod",
+    "conf": 0.3406613767147064
+   },
+   {
+    "start_frame": 270,
+    "pred": "light_bow",
+    "conf": 0.4299030900001526
+   },
+   {
+    "start_frame": 285,
+    "pred": "nod",
+    "conf": 0.3802533745765686
+   },
+   {
+    "start_frame": 300,
+    "pred": "light_bow",
+    "conf": 0.36407068371772766
+   },
+   {
+    "start_frame": 315,
+    "pred": "nod",
+    "conf": 0.3780907094478607
+   },
+   {
+    "start_frame": 330,
+    "pred": "light_bow",
+    "conf": 0.3843519687652588
+   },
+   {
+    "start_frame": 345,
+    "pred": "light_bow",
+    "conf": 0.372420072555542
+   },
+   {
+    "start_frame": 360,
+    "pred": "nod",
+    "conf": 0.37434402108192444
+   },
+   {
+    "start_frame": 375,
+    "pred": "nod",
+    "conf": 0.3913151025772095
+   },
+   {
+    "start_frame": 390,
+    "pred": "nod",
+    "conf": 0.481884241104126
+   },
+   {
+    "start_frame": 405,
+    "pred": "nod",
+    "conf": 0.4782528281211853
+   },
+   {
+    "start_frame": 420,
+    "pred": "nod",
+    "conf": 0.41027429699897766
+   },
+   {
+    "start_frame": 435,
+    "pred": "nod",
+    "conf": 0.3779495358467102
+   },
+   {
+    "start_frame": 450,
+    "pred": "nod",
+    "conf": 0.41328346729278564
+   },
+   {
+    "start_frame": 465,
+    "pred": "light_bow",
+    "conf": 0.42245790362358093
+   },
+   {
+    "start_frame": 480,
+    "pred": "nod",
+    "conf": 0.3572721779346466
+   },
+   {
+    "start_frame": 495,
+    "pred": "nod",
+    "conf": 0.43456679582595825
+   },
+   {
+    "start_frame": 510,
+    "pred": "nod",
+    "conf": 0.4451237916946411
+   },
+   {
+    "start_frame": 525,
+    "pred": "nod",
+    "conf": 0.44617587327957153
+   },
+   {
+    "start_frame": 540,
+    "pred": "nod",
+    "conf": 0.46786248683929443
+   },
+   {
+    "start_frame": 555,
+    "pred": "shake",
+    "conf": 0.4494432806968689
+   },
+   {
+    "start_frame": 570,
+    "pred": "shake",
+    "conf": 0.4828869700431824
+   }
+  ]
+ },
+ "shake_fr2_front": {
+  "true": "shake",
+  "seq_length": 30,
+  "stride": 15,
+  "windows": [
+   {
+    "start_frame": 0,
+    "pred": "nod",
+    "conf": 0.48300817608833313
+   },
+   {
+    "start_frame": 15,
+    "pred": "nod",
+    "conf": 0.513106107711792
+   },
+   {
+    "start_frame": 30,
+    "pred": "nod",
+    "conf": 0.5154253244400024
+   },
+   {
+    "start_frame": 45,
+    "pred": "nod",
+    "conf": 0.4664836823940277
+   },
+   {
+    "start_frame": 60,
+    "pred": "nod",
+    "conf": 0.4460500478744507
+   },
+   {
+    "start_frame": 75,
+    "pred": "nod",
+    "conf": 0.4708779752254486
+   },
+   {
+    "start_frame": 90,
+    "pred": "nod",
+    "conf": 0.5332090854644775
+   },
+   {
+    "start_frame": 105,
+    "pred": "nod",
+    "conf": 0.5565523505210876
+   },
+   {
+    "start_frame": 120,
+    "pred": "nod",
+    "conf": 0.5579338073730469
+   },
+   {
+    "start_frame": 135,
+    "pred": "nod",
+    "conf": 0.5683000087738037
+   },
+   {
+    "start_frame": 150,
+    "pred": "nod",
+    "conf": 0.5376762747764587
+   },
+   {
+    "start_frame": 165,
+    "pred": "nod",
+    "conf": 0.5449953079223633
+   },
+   {
+    "start_frame": 180,
+    "pred": "nod",
+    "conf": 0.5327396392822266
+   },
+   {
+    "start_frame": 195,
+    "pred": "nod",
+    "conf": 0.537848711013794
+   },
+   {
+    "start_frame": 210,
+    "pred": "nod",
+    "conf": 0.5330711007118225
+   },
+   {
+    "start_frame": 225,
+    "pred": "nod",
+    "conf": 0.5386620759963989
+   },
+   {
+    "start_frame": 240,
+    "pred": "nod",
+    "conf": 0.5384807586669922
+   },
+   {
+    "start_frame": 255,
+    "pred": "nod",
+    "conf": 0.5216449499130249
+   },
+   {
+    "start_frame": 270,
+    "pred": "nod",
+    "conf": 0.5363513231277466
+   },
+   {
+    "start_frame": 285,
+    "pred": "nod",
+    "conf": 0.5275551080703735
+   },
+   {
+    "start_frame": 300,
+    "pred": "nod",
+    "conf": 0.5309752225875854
+   },
+   {
+    "start_frame": 315,
+    "pred": "nod",
+    "conf": 0.5240799188613892
+   },
+   {
+    "start_frame": 330,
+    "pred": "nod",
+    "conf": 0.527969479560852
+   },
+   {
+    "start_frame": 345,
+    "pred": "nod",
+    "conf": 0.511214017868042
+   },
+   {
+    "start_frame": 360,
+    "pred": "nod",
+    "conf": 0.5424456000328064
+   },
+   {
+    "start_frame": 375,
+    "pred": "nod",
+    "conf": 0.5331085920333862
+   },
+   {
+    "start_frame": 390,
+    "pred": "nod",
+    "conf": 0.5361131429672241
+   },
+   {
+    "start_frame": 405,
+    "pred": "nod",
+    "conf": 0.541748046875
+   },
+   {
+    "start_frame": 420,
+    "pred": "nod",
+    "conf": 0.5686001181602478
+   },
+   {
+    "start_frame": 435,
+    "pred": "nod",
+    "conf": 0.5788022875785828
+   },
+   {
+    "start_frame": 450,
+    "pred": "nod",
+    "conf": 0.5641987919807434
+   },
+   {
+    "start_frame": 465,
+    "pred": "nod",
+    "conf": 0.5782821774482727
+   },
+   {
+    "start_frame": 480,
+    "pred": "nod",
+    "conf": 0.5592376589775085
+   }
+  ]
+ },
+ "wave_fr2_front": {
+  "true": "wave",
+  "seq_length": 30,
+  "stride": 15,
+  "windows": [
+   {
+    "start_frame": 0,
+    "pred": "wave",
+    "conf": 0.8445523381233215
+   },
+   {
+    "start_frame": 15,
+    "pred": "wave",
+    "conf": 0.9869893193244934
+   },
+   {
+    "start_frame": 30,
+    "pred": "wave",
+    "conf": 0.9895198345184326
+   },
+   {
+    "start_frame": 45,
+    "pred": "wave",
+    "conf": 0.9913368225097656
+   },
+   {
+    "start_frame": 60,
+    "pred": "wave",
+    "conf": 0.9911428689956665
+   },
+   {
+    "start_frame": 75,
+    "pred": "wave",
+    "conf": 0.9890102744102478
+   },
+   {
+    "start_frame": 90,
+    "pred": "wave",
+    "conf": 0.9840547442436218
+   },
+   {
+    "start_frame": 105,
+    "pred": "wave",
+    "conf": 0.8553898334503174
+   },
+   {
+    "start_frame": 120,
+    "pred": "wave",
+    "conf": 0.9330779910087585
+   },
+   {
+    "start_frame": 135,
+    "pred": "wave",
+    "conf": 0.9929448962211609
+   },
+   {
+    "start_frame": 150,
+    "pred": "wave",
+    "conf": 0.9899600744247437
+   },
+   {
+    "start_frame": 165,
+    "pred": "wave",
+    "conf": 0.9890336990356445
+   },
+   {
+    "start_frame": 180,
+    "pred": "wave",
+    "conf": 0.9889317750930786
+   },
+   {
+    "start_frame": 195,
+    "pred": "wave",
+    "conf": 0.9893472194671631
+   },
+   {
+    "start_frame": 210,
+    "pred": "wave",
+    "conf": 0.9903253316879272
+   },
+   {
+    "start_frame": 225,
+    "pred": "wave",
+    "conf": 0.9907597303390503
+   },
+   {
+    "start_frame": 240,
+    "pred": "wave",
+    "conf": 0.9910082221031189
+   },
+   {
+    "start_frame": 255,
+    "pred": "wave",
+    "conf": 0.9891513586044312
+   },
+   {
+    "start_frame": 270,
+    "pred": "wave",
+    "conf": 0.9370146989822388
+   },
+   {
+    "start_frame": 285,
+    "pred": "wave",
+    "conf": 0.9560481905937195
+   },
+   {
+    "start_frame": 300,
+    "pred": "wave",
+    "conf": 0.9916314482688904
+   },
+   {
+    "start_frame": 315,
+    "pred": "wave",
+    "conf": 0.992154061794281
+   },
+   {
+    "start_frame": 330,
+    "pred": "wave",
+    "conf": 0.992917537689209
+   },
+   {
+    "start_frame": 345,
+    "pred": "wave",
+    "conf": 0.9925844073295593
+   },
+   {
+    "start_frame": 360,
+    "pred": "wave",
+    "conf": 0.992035448551178
+   },
+   {
+    "start_frame": 375,
+    "pred": "wave",
+    "conf": 0.9934739470481873
+   },
+   {
+    "start_frame": 390,
+    "pred": "wave",
+    "conf": 0.9955635070800781
+   },
+   {
+    "start_frame": 405,
+    "pred": "wave",
+    "conf": 0.9943233728408813
+   },
+   {
+    "start_frame": 420,
+    "pred": "wave",
+    "conf": 0.9887208342552185
+   },
+   {
+    "start_frame": 435,
+    "pred": "wave",
+    "conf": 0.9841869473457336
+   },
+   {
+    "start_frame": 450,
+    "pred": "wave",
+    "conf": 0.9874531626701355
+   }
+  ]
+ }
+}
