@@ -14,7 +14,7 @@ CONFIGS = [
     ("B_facing",        "1", "0", "0"),
     ("C_facing_mirror", "1", "1", "0"),
     ("D_final",         "1", "1", "1"),
-    ("E7_friend_train", "1", "1", "1"),   # D + 친구 영상을 학습에 추가 (학습 3명), 정면 테스트만 의미 있음
+    ("E7_friend_train", "1", "1", "1"),   # D + 친구B 영상을 학습에 추가 (학습 3명), 정면 테스트만 의미 있음
     ("E8_cnn1d",        "1", "1", "1"),   # D와 같은 데이터·전처리, 모델만 1D-CNN (시간축 유지)
     ("E9_head_mlp",     "1", "1", "1"),   # D + 어깨 기준 머리 상대 좌표
     ("E9_head_cnn1d",   "1", "1", "1"),   # E8 + 어깨 기준 머리 상대 좌표
@@ -48,7 +48,7 @@ for name, facing, mirror, post in CONFIGS:
         })
         print(f"\n===== {name} / seed {seed} =====", flush=True)
         scripts = ["p2_create_dataset.py", "p3_train_mlp.py"]
-        if not name.startswith("E7"):          # E7은 친구가 학습에 들어가서 친구 테스트는 하지 않음
+        if not name.startswith("E7"):          # E7은 친구B가 학습에 들어가서 친구B 테스트는 하지 않음
             scripts.append("p4_eval_test.py")
         for script in scripts:
             subprocess.run([sys.executable, str(SCRIPTS / script)], env=env, check=True)

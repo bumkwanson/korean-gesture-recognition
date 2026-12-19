@@ -51,7 +51,7 @@ AUGMENT_MIRROR = _flag("AUGMENT_MIRROR", AUGMENT_MIRROR)
 USE_VELOCITY = _flag("USE_VELOCITY", USE_VELOCITY)
 POSTPROCESS = _flag("POSTPROCESS", POSTPROCESS)
 
-# 실험 7: 친구(원래 테스트) 영상도 학습에 넣기 -> 학습 3명. 이때 평가는 정면 테스트(다른 사람)로만 한다.
+# 실험 7: 친구B(원래 테스트) 영상도 학습에 넣기 -> 학습 3명. 이때 평가는 정면 테스트(다른 사람)로만 한다.
 ADD_FRIEND_TO_TRAIN = _flag("ADD_FRIEND_TO_TRAIN", False)
 FRIEND_DIR = ROOT / "data" / "test_keypoints"
 

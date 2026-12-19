@@ -1,6 +1,6 @@
 # 사람 단위 교차 검증 (Leave-One-Person-Out)
-# 4명(여자친구 gf, 본인 me, 친구 fr, 정면 친구 fr2) 중 한 명을 빼고 나머지로 학습 -> 뺀 사람으로 테스트.
-# "결론이 테스트 친구 한 명에게만 맞는 것 아닌가?"를 확인하기 위한 실험.
+# 4명(친구A gf, 본인 me, 친구B fr, 친구C fr2) 중 한 명을 빼고 나머지로 학습 -> 뺀 사람으로 테스트.
+# "결론이 테스트 친구B 한 명에게만 맞는 것 아닌가?"를 확인하기 위한 실험.
 # - 비교: D(최종 전처리) vs E9(D + 머리 상대 좌표), 학습 seed 1, 2, 42
 # - 검증 데이터로 고르지 않고 30 epoch 마지막 모델을 그대로 평가 (테스트 사람을 고르는 데 쓰지 않기 위해)
 # 실행: python scripts/run_lopo.py   -> results/summary_lopo.csv
@@ -23,7 +23,7 @@ from utils.features import normalize_facing, mirror, add_head_relative
 
 CLASSES = ["deep_bow", "light_bow", "nod", "shake", "wave"]
 DIRS = [ROOT / "data" / "raw_keypoints", ROOT / "data" / "test_keypoints", ROOT / "data" / "test_front_keypoints"]
-PEOPLE = {"gf": "여자친구", "me": "본인", "fr": "친구", "fr2": "정면 친구"}
+PEOPLE = {"gf": "친구A", "me": "본인", "fr": "친구B", "fr2": "친구C"}
 CONFIGS = {"D_final": False, "E9_head": True}   # 머리 상대 좌표 사용 여부
 SEEDS = [1, 2, 42]
 
