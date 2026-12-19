@@ -17,11 +17,10 @@ MediaPipe 3D 키포인트로 5가지 동작을 분류합니다. 기존 베이스
 Python 3.10
 
 ```bash
-conda env create -f environment.yml
-conda activate ai_ml_final
-pip install torch          # GPU는 pytorch.org 에서 CUDA 버전에 맞게 설치
-# 또는: pip install -r requirements.txt
+pip install -r requirements.txt
 ```
+
+conda를 쓰면: `conda env create -f environment.yml` → `conda activate ai_ml_final` → `pip install torch` (GPU는 pytorch.org 에서 CUDA 버전에 맞게 설치)
 
 ## 2. 최종 모델 재현 (레포의 키포인트로 바로 실행)
 
@@ -38,6 +37,15 @@ python scripts/p4_predict.py          # 영상 1개 예측 + viser 3D 시각화 
 ```
 
 `p2_create_dataset.py`의 기본값이 최종 모델(E12)입니다: 몸 방향 정규화 + 좌우 반전(train만) + 과제 3 후처리 + 어깨 기준 머리 상대 좌표 + 2초 윈도우 + GRU. 기대 결과(학습 seed 42): 친구B 테스트 윈도우 89.6%, 영상 10/10.
+
+### 데모 실행 방법
+
+```bash
+python scripts/p4_eval_test.py   # 테스트 영상 10개의 예측·확신도 출력, 윈도우별 예측을 results/timeline_test_final_E12.json 에 저장
+python scripts/p4_predict.py     # 영상 1개(INPUT_PATH)의 클래스별 확률 출력 + viser 3D 시각화
+```
+
+재실행 순서: (`p1_local_videos` →) `p1_2_post_processing`(p2가 불러 씀) → `p2_create_dataset` → `p3_train_mlp` → `p4_eval_test` / `p4_predict`
 
 ## 3. 비교 실험 재현
 
