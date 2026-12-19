@@ -56,9 +56,26 @@ class ActionCNN1D(nn.Module):
         return self.fc(self.conv(x).squeeze(-1))
 
 
+# 실험 12·13: 순환 모델 (GRU / LSTM)
+# 프레임을 순서대로 하나씩 읽으며 상태(hidden)를 갱신하고, 마지막 상태로 분류한다.
+# 1D-CNN(짧은 구간 패턴)과 달리 윈도우 전체의 순서를 기억할 수 있다.
+class ActionRNN(nn.Module):
+    def __init__(self, in_features=99, num_classes=5, cell="gru", hidden=64):
+        super().__init__()
+        rnn = nn.GRU if cell == "gru" else nn.LSTM
+        self.rnn = rnn(in_features, hidden, num_layers=1, batch_first=True)   # (B, T, F) -> (B, T, 64)
+        self.fc = nn.Linear(hidden, num_classes)
+
+    def forward(self, x):                   # x: (B, T, F)
+        out, _ = self.rnn(x)
+        return self.fc(out[:, -1])          # 마지막 프레임의 상태 -> (B, 5)
+
+
 def build_model(model_type, seq_len, n_features, num_classes):
     if model_type == "cnn1d":
         return ActionCNN1D(in_features=n_features, num_classes=num_classes)
+    if model_type in ("gru", "lstm"):
+        return ActionRNN(in_features=n_features, num_classes=num_classes, cell=model_type)
     return ActionMLP(input_size=seq_len * n_features, num_classes=num_classes)
 
 

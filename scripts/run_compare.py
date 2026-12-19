@@ -20,6 +20,8 @@ CONFIGS = [
     ("E9_head_cnn1d",   "1", "1", "1"),   # E8 + 어깨 기준 머리 상대 좌표
     ("E10_win2s",       "1", "1", "1"),   # E9 + 윈도우 1초 -> 2초 (깊은 인사 실패 분석에서 나온 해결책)
     ("E11_head_only",   "0", "0", "0"),   # A(원본) + 머리 상대 좌표만: 머리 좌표 하나의 효과
+    ("E12_gru",         "1", "1", "1"),   # E10과 같은 입력, 모델만 GRU
+    ("E13_lstm",        "1", "1", "1"),   # E10과 같은 입력, 모델만 LSTM
 ]
 SEEDS = [1, 2, 42]   # 42를 마지막에: 끝나면 체크포인트가 최종 모델(seed 42)로 남음
 
@@ -42,9 +44,9 @@ for name, facing, mirror, post in CONFIGS:
             "POSTPROCESS": post,
             "TRAIN_SEED": str(seed),
             "ADD_FRIEND_TO_TRAIN": "1" if name.startswith("E7") else "0",
-            "MODEL_TYPE": "cnn1d" if ("cnn1d" in name) else "mlp",
-            "USE_HEAD_REL": "1" if name.startswith(("E9", "E10", "E11")) else "0",
-            "SEQ_LENGTH": "60" if name.startswith("E10") else "30",
+            "MODEL_TYPE": "cnn1d" if ("cnn1d" in name) else "gru" if name.startswith("E12") else "lstm" if name.startswith("E13") else "mlp",
+            "USE_HEAD_REL": "1" if name.startswith(("E9", "E10", "E11", "E12", "E13")) else "0",
+            "SEQ_LENGTH": "60" if name.startswith(("E10", "E12", "E13")) else "30",
         })
         print(f"\n===== {name} / seed {seed} =====", flush=True)
         scripts = ["p2_create_dataset.py", "p3_train_mlp.py"]

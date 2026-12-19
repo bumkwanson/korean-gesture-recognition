@@ -21,9 +21,9 @@ VAL_RATIO = 0.2
 SEED = 42
 
 # 실험 이름: 결과 파일(results/)에 이 이름이 붙는다.
-# 아래 기본값 = 최종 모델(E10): 방향 정규화 + 좌우 반전 + 후처리 + 머리 상대 좌표 + 2초 윈도우.
+# 아래 기본값 = 최종 모델(E12): 방향 정규화 + 좌우 반전 + 후처리 + 머리 상대 좌표 + 2초 윈도우 + GRU.
 # 다른 설정은 run_compare.py가 환경변수로 바꿔서 실행한다.
-RUN_NAME = "final_E10"
+RUN_NAME = "final_E12"
 
 # 실험 2: 몸 방향(yaw) 정규화 사용 여부
 NORMALIZE_FACING = True
@@ -55,8 +55,8 @@ POSTPROCESS = _flag("POSTPROCESS", POSTPROCESS)
 ADD_FRIEND_TO_TRAIN = _flag("ADD_FRIEND_TO_TRAIN", False)
 FRIEND_DIR = ROOT / "data" / "test_keypoints"
 
-# 실험 8: 모델 종류 (mlp = 베이스라인, cnn1d = 시간축을 유지하는 1D-CNN). p3, p4가 config.json에서 읽는다.
-MODEL_TYPE = os.environ.get("MODEL_TYPE", "mlp")
+# 실험 8·12·13: 모델 종류 (mlp = 베이스라인, cnn1d = 1D-CNN, gru, lstm). p3, p4가 config.json에서 읽는다.
+MODEL_TYPE = os.environ.get("MODEL_TYPE", "gru")   # 최종 모델(E12) = GRU
 
 # 실험 9: 어깨 기준 머리 상대 좌표 추가 (실패 분석에서 나온 해결책)
 USE_HEAD_REL = _flag("USE_HEAD_REL", True)   # 최종 모델은 사용
